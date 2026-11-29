@@ -1,0 +1,9 @@
+class C:
+    num = Num()
+
+a, b = C(), C()
+a.num = -8
+b.num = 2.5
+print(a.num, b.num)
+a.num = "python"
+print(a.num, b.num)

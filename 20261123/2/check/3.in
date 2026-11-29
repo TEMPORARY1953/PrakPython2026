@@ -1,0 +1,14 @@
+class Both(int):
+    def __len__(self):
+        return 100
+
+class C:
+    num = Num()
+
+c = C()
+c.num = Both(7)
+print(c.num + 2)
+c.num = ""
+print(c.num)
+c.num = [1, 2, 3, 4]
+print(c.num)

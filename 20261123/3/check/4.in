@@ -1,0 +1,16 @@
+v = Vowel(u="U", e="E")
+print(v, v.full)
+v.full = True
+print(v.full)
+try:
+    print(v.b)
+except AttributeError:
+    print("AttributeError read b")
+try:
+    v.b = 1
+except AttributeError:
+    print("AttributeError write b")
+try:
+    Vowel(b=7)
+except AttributeError:
+    print("AttributeError init b")

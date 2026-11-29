@@ -1,0 +1,15 @@
+@objcount
+class Item:
+    def __init__(self, value):
+        self.value = value
+
+    def __del__(self):
+        print("del", self.value)
+
+x = Item(3)
+y = Item(7)
+print(x.value + y.value, Item.counter)
+del x
+print(Item.counter)
+del y
+print(Item.counter)

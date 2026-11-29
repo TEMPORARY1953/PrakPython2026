@@ -1,0 +1,4 @@
+'' False 42
+AttributeError a
+AttributeError z
+AttributeError write z

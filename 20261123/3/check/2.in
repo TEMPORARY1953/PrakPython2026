@@ -1,0 +1,11 @@
+v = Vowel()
+print(repr(str(v)), v.full, v.answer)
+for name in ("a", "z"):
+    try:
+        print(getattr(v, name))
+    except AttributeError:
+        print("AttributeError", name)
+try:
+    v.z = 5
+except AttributeError:
+    print("AttributeError write z")
