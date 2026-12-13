@@ -1,0 +1,13 @@
+hello world
+store 5 a
+store nope b
+add a b c
+add a b
+sub a b c extra
+unknown x y z
+out c
+ifeq c a end
+out b
+end:
+out b
+stop

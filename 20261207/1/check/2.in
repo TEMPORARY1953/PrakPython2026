@@ -1,0 +1,9 @@
+class A(metaclass=dump):
+    def __init__(self, x, flag=False):
+        self.x = x
+        self.flag = flag
+    def calc(self, y, z=2.5):
+        return self.x + y + z
+a = A(4, True)
+print(a.calc(3))
+print(a.calc(y=1, z=0.5))

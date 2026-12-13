@@ -1,0 +1,22 @@
+store 2 a
+store 3 b
+store 2 c
+ifeq a c L1
+out b
+L1: out a
+ifne a b L2
+out b
+L2: out c
+ifgt b a L3
+out a
+L3: out b
+ifge a c L4
+out a
+L4: out c
+iflt a b L5
+out a
+L5: out b
+ifle a b L6
+out a
+L6: out c
+stop

@@ -1,0 +1,15 @@
+store 10 a
+store 3 b
+store 13 c
+add a b d
+sub a b e
+mul a b f
+div a b g
+ifeq d c ok
+out a
+ok:
+out d
+out e
+out f
+out g
+stop

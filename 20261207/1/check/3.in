@@ -1,0 +1,8 @@
+class A(metaclass=dump):
+    def zero(self):
+        return 42
+    def show(self, a, b, c):
+        return str(a) + ":" + str(b) + ":" + str(c)
+a = A()
+print(a.zero())
+print(a.show("x", 2, c=False))

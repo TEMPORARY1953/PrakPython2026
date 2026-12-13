@@ -1,0 +1,7 @@
+store 7 a
+out a
+ifeq a a finish
+out a
+finish:
+stop
+out a

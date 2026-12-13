@@ -1,0 +1,8 @@
+store 1 a
+store 0 b
+div a b c
+out c
+ifeq a a finish
+out a
+finish:
+out b

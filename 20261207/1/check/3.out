@@ -1,0 +1,4 @@
+zero: (), {}
+42
+show: ('x', 2), {'c': False}
+x:2:False

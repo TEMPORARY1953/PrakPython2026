@@ -1,0 +1,16 @@
+store 2 a
+store 3 b
+store 2 c
+ifeq a b bad
+out a
+ifne a c bad
+out a
+ifgt a b bad
+out a
+ifge a b bad
+out a
+iflt b a bad
+out b
+ifle b a bad
+out b
+bad:

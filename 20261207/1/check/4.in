@@ -1,0 +1,9 @@
+class A(metaclass=dump):
+    def __init__(self, x):
+        self.x = x
+    def change(self, value, step=1):
+        self.x += value * step
+        return self.x
+a = A(5)
+print(a.change(2))
+print(a.change(value=3, step=2))

@@ -1,0 +1,4 @@
+store 10 a
+out a
+ifeq a a nowhere
+out a
