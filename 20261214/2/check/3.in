@@ -1,0 +1,11 @@
+import asyncio
+import random
+async def main():
+    a = [3, -2, 5, -2, 0, 3, -7, 1]
+    t, b = await mtasks(a)
+    print(len(t))
+    random.shuffle(t)
+    await asyncio.gather(*t)
+    print(*b)
+    print(b == sorted(a))
+asyncio.run(main())
