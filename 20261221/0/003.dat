@@ -1,0 +1,17 @@
+for x, y, w in (4, 4, 4), (0, 0, 7), (0, 4, 10), (-3, -3, 6), (1, 2, -2), (1, 1, 11), (-2, -2, 1):
+    Sq = Square(x, y, w) if w >= 0 else ...
+    match Sq:
+        case Square(y=0):
+            print("Zero y")
+        case Square(0):
+            print("Zero x")
+        case Square(h=h) if h > 10:
+            print("Large")
+        case Square(w=w) if w < 2:
+            print("Small")
+        case Square(center=(0, 0)):
+            print("Zero centered")
+        case Square():
+            print("Just square")
+        case _:
+            print("WAT")

@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+Sq = Square(3., 4., 5.)
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.center = 1., 2.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.x, Sq.y = 1., 2.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.center += 1., 2.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.w = 6.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.h = 4.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))
+Sq.s = -3.
+print(*(getattr(Sq, a) for a in ("x", "y", "w", "h", "s", "center")))

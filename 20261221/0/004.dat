@@ -1,0 +1,21 @@
+import random
+random.seed(1345)
+S = [Square(x, y, w) if w >= 0 else ... for x, y, w in (
+    (4, 4, 4), (0, 0, 7), (0, 4, 10), (-3, -3, 6),
+    (1, 2, -2), (1, 1, 11), (-2, -2,  1))]
+N = 0
+for i in range(200000):
+    match random.choice(S):
+        case Square(y=0):
+            N += 1
+        case Square(0):
+            N += 2
+        case Square(h=h) if h > 10:
+            N += 3
+        case Square(w=w) if w < 2:
+            N -= 1
+        case Square(center=(0, 0)):
+            N -= 2
+        case Square():
+            N -= 3
+print(N)
